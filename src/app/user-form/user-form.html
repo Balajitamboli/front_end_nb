@@ -1,0 +1,43 @@
+<div class="container" style="position: absolute; align-content: center;">
+  <form [formGroup]="userForm">
+
+    <div>
+      <label>First Name</label>
+      <input formControlName="first_name" />
+    </div>
+    <br>
+    <div>
+      <label>Middle Name</label>
+      <input formControlName="middle_name" />
+    </div>
+<br>
+
+    <div>
+      <label>last Name</label>
+      <input formControlName="last_name" />
+    </div>
+<br>
+        <div>
+      <label>email</label>
+      <input formControlName="email" />
+    </div>
+<br>
+    <div>
+      <label>mobile</label>
+      <input formControlName="mobile" />
+      
+    </div>
+<br>
+    <div>
+      <label>address</label>
+      <input type="text" formControlName="address" />
+    </div>
+<br>
+     <div>
+      <label>dateOfBirth</label>
+      <input type="text" formControlName="dateOfBirth" />
+    </div>
+<br>
+    <button type="submit" (click)="createUser()">Submit</button>
+  </form>
+</div>
